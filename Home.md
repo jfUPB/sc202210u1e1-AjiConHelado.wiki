@@ -1,7 +1,7 @@
 ## justificacion en lenguaje de alto nivel:
 
 
-![ksnip_20220211-232238](https://user-images.githubusercontent.com/79388740/153696353-457d716e-e573-48c2-907f-44518e89aeaa.png)
+![ksnip_20220212-002050](https://user-images.githubusercontent.com/79388740/153697953-d6ff0514-207e-4aff-b3f4-2051176661da.png)
 
 las variables que en program.asm pusimos como:
 ![ksnip_20220211-232650](https://user-images.githubusercontent.com/79388740/153696448-c689f960-dea6-4793-b097-65414a263317.png)
