@@ -11,5 +11,6 @@ ahora se ven asi, se crea listas para mostrar el destino de la ram en las que ne
 luego se entra al loop de recepcion del teclado, donde dependiendo que coor de tinte tenga la pantalla se espera recibir o la tecla c o la f;
 el procedimiento enntonces sera, prreguntar si el color del tinte es blanco o negro, entrar al respectivo loop dependiendo del color, y en ese loop esperar recibir input del teclado y si este viene de la tecla correspondiente, se cambia el color del tinte y se hace el salto al loop de fill.
 
-![ksnip_20220211-232238](https://user-images.githubusercontent.com/79388740/153698117-df301942-abab-46af-8fbd-88da1c045b97.png)
+![ksnip_20220212-002541](https://user-images.githubusercontent.com/79388740/153698157-5d9b1931-eb3b-4031-9be6-197a91e5a57e.png)
+
 
