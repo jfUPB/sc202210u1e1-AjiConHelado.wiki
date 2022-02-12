@@ -1,34 +1,5 @@
 ## justificacion en lenguaje de alto nivel:
-`list <int> input_teclado=new list<int>(24576,0);`
 
-`list <int> tecla_f= new list<int>(70,0);`
 
-`list <int> tecla_c= new list<int>(67,0);`
-`int color_tinte =0;`
-
-`while(i=o,i==1) //loopinfinito`
-`{`
-  `color_pantalla=color_tinte;`
-
-  `while(color_pantalla= -1) //tinte negro`
-`{`
-    `if(input_teclado[1] == 1 ) `
-    `{`
-        `if(tecla_c[1]=1)`
-       `color_tinte = 0`
-       `fill_loop(color_tinte)`
-    `}`
-      
-`}`
-  
-
-  `while(color_pantalla==0) //tinte blanco`
-  `if(input_teclado[1] == 1 ) `
-    `{`
-        `if(tecla_f[1]=1)`
-       `color_tinte = -1`
-       `fill_loop(color_tinte)`
-    `}`
-`}`
-
+![ksnip_20220211-232238](https://user-images.githubusercontent.com/79388740/153696353-457d716e-e573-48c2-907f-44518e89aeaa.png)
 
